@@ -1,15 +1,6 @@
 {
-  "generatedAt": "2026-12-02T19:11:57Z",
+  "generatedAt": "2026-12-03T04:04:11Z",
   "upcoming": [
-    {
-      "title": "The Data Dinner [STAGED]",
-      "startAt": "2026-12-03T02:00:00.000Z",
-      "endAt": "2026-12-03T04:30:00.000Z",
-      "url": "https://luma.com/thedatadinner",
-      "coverUrl": "https://images.lumacdn.com/uploads/yz/b3cc76af-3234-452f-a6f5-8a32dd8923ba.png",
-      "city": "",
-      "venue": ""
-    },
     {
       "title": "AGI for BCI Hack Day [STAGED]",
       "startAt": "2026-12-12T19:00:00.000Z",
@@ -30,6 +21,15 @@
     }
   ],
   "past": [
+    {
+      "title": "The Data Dinner [STAGED]",
+      "startAt": "2026-12-03T02:00:00.000Z",
+      "endAt": "2026-12-03T04:30:00.000Z",
+      "url": "https://luma.com/thedatadinner",
+      "coverUrl": "https://images.lumacdn.com/uploads/yz/b3cc76af-3234-452f-a6f5-8a32dd8923ba.png",
+      "city": "",
+      "venue": ""
+    },
     {
       "title": "SHOKUNIN: The Mastery Path",
       "startAt": "2026-11-25T02:30:00.000Z",
@@ -468,15 +468,6 @@
       "endAt": "2026-06-14T07:00:00.000Z",
       "url": "https://luma.com/californiapeptideclub3",
       "coverUrl": "https://images.lumacdn.com/uploads/iq/3e1fa469-9e38-469b-8ab6-b1b7925a27f9.png",
-      "city": "",
-      "venue": ""
-    },
-    {
-      "title": "Sci-Fi Reading + Movie Night Ep. II: The Expanse",
-      "startAt": "2026-06-11T02:00:00.000Z",
-      "endAt": "2026-06-11T06:30:00.000Z",
-      "url": "https://luma.com/scifinight2",
-      "coverUrl": "https://images.lumacdn.com/uploads/rp/78a2d89f-fa4f-4484-a107-c4d0866c272a.png",
       "city": "",
       "venue": ""
     }
