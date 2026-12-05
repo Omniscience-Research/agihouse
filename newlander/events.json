@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-04T14:04:56Z",
+  "generatedAt": "2026-12-05T03:42:36Z",
   "upcoming": [
+    {
+      "title": "The New Givers: A Night at AGI House",
+      "startAt": "2026-12-11T03:30:00.000Z",
+      "endAt": "2026-12-11T08:00:00.000Z",
+      "url": "https://luma.com/newgivers",
+      "coverUrl": "https://images.lumacdn.com/api-uploads/70/010d360c-0616-4f0f-a011-5d5b05ca004c.png",
+      "city": "",
+      "venue": ""
+    },
     {
       "title": "AGI for BCI Hack Day [STAGED]",
       "startAt": "2026-12-12T19:00:00.000Z",
