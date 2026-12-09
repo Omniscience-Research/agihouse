@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:03:24Z",
+  "generatedAt": "2026-12-09T04:03:29Z",
   "upcoming": [
     {
       "title": "The New Givers: A Night at AGI House",
@@ -11,20 +11,20 @@
       "venue": ""
     },
     {
-      "title": "AGI for BCI Hack Day [STAGED]",
-      "startAt": "2026-12-12T19:00:00.000Z",
-      "endAt": "2026-12-13T03:00:00.000Z",
-      "url": "https://luma.com/agi-for-bci-staged",
-      "coverUrl": "https://images.lumacdn.com/uploads/a7/7768cfd8-a8a7-45bc-93e4-0f2ca7b3c96d.jpg",
-      "city": "",
-      "venue": ""
-    },
-    {
       "title": "SF \u00d7 MIT Hack Day: Peptides - Claims vs Evidence",
       "startAt": "2027-01-23T18:00:00.000Z",
       "endAt": "2027-01-24T04:00:00.000Z",
       "url": "https://luma.com/sfxmit-peptides-staged",
       "coverUrl": "https://images.lumacdn.com/uploads/th/1752132e-e3bc-4b4d-a2a3-0396b59ea5cb.png",
+      "city": "",
+      "venue": ""
+    },
+    {
+      "title": "AGI for BCI Hack Day",
+      "startAt": "2027-02-06T19:00:00.000Z",
+      "endAt": "2027-02-07T03:00:00.000Z",
+      "url": "https://luma.com/agi-for-bci",
+      "coverUrl": "https://images.lumacdn.com/uploads/a7/7768cfd8-a8a7-45bc-93e4-0f2ca7b3c96d.jpg",
       "city": "",
       "venue": ""
     }
