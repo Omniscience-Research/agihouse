@@ -4,185 +4,54 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Private Dinners | AGI House SF</title>
-<meta name="description" content="Sponsor a private dinner at AGI House SF. Seated three-course meal, invited guest list, the whole Bay at night." />
 <meta name="robots" content="noindex, nofollow" />
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Private Dinners | AGI House SF" />
-<meta property="og:description" content="Sponsor a private dinner at AGI House SF. Seated three-course meal, invited guest list, the whole Bay at night." />
 <link rel="icon" type="image/png" href="../newlander/assets/agi-logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Jost:wght@300;400&display=swap" rel="stylesheet">
-<style>
-  @font-face{
-    font-family:'Delight';
-    src:url('../newlander/assets/fonts/Delight-VF.woff2') format('woff2-variations'),
-        url('../newlander/assets/fonts/Delight-Light.woff2') format('woff2'),
-        url('../newlander/assets/fonts/Delight-Light.otf') format('opentype');
-    font-weight:100 900;font-style:normal;font-display:swap;
-  }
-  :root{
-    --bg:#000;
-    --text:#ECE9E1;
-    --mute:#8b8b8b;
-    --line:rgba(255,255,255,.10);
-    --line-2:rgba(255,255,255,.22);
-    --display:'Delight','Jost','Inter',sans-serif;
-    --body:'Inter',sans-serif;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{background:var(--bg);color:var(--text);font-family:var(--body);font-weight:400;font-size:15px;line-height:1.7;
-    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-  a{color:inherit;text-decoration:none}
-  .wrap{max-width:820px;margin:0 auto;padding:0 40px}
-  @media(max-width:520px){.wrap{padding:0 22px}}
-
-  header{padding:26px 0;border-bottom:1px solid var(--line)}
-  .brand{display:flex;align-items:center;gap:13px;font-family:var(--display);text-transform:uppercase;font-size:15px;letter-spacing:.22em}
-  .brand img{width:28px;height:28px;object-fit:contain}
-
-  .eyebrow{text-transform:uppercase;letter-spacing:.28em;font-size:11px;font-weight:500;color:var(--mute)}
-  h1,h2,.price{font-family:var(--display);text-transform:uppercase;font-weight:300;line-height:1.05}
-  h1{font-size:clamp(40px,8vw,76px);letter-spacing:.04em;margin:18px 0 34px}
-  h2{font-size:clamp(24px,4.4vw,34px);letter-spacing:.06em}
-
-  .hero{padding:96px 0 72px}
-  .lead{font-size:18px;line-height:1.65;font-weight:300;max-width:60ch}
-  .lead + .lead{margin-top:18px}
-  .lead b{font-weight:500}
-
-  section{padding:64px 0;border-top:1px solid var(--line)}
-
-  .offer{display:grid;grid-template-columns:180px 1fr;gap:56px;align-items:start}
-  .price{font-size:clamp(48px,8vw,72px);letter-spacing:.02em}
-  .price-note{color:var(--mute);font-size:13px;margin-top:10px}
-  .incl{list-style:none}
-  .incl li{padding:13px 0;border-bottom:1px solid var(--line);font-weight:300;font-size:16px}
-  .incl li:first-child{padding-top:0}
-  .incl li:last-child{border-bottom:0}
-  @media(max-width:680px){.offer{grid-template-columns:1fr;gap:28px}}
-
-  .dhead{display:flex;align-items:baseline;gap:18px;margin-bottom:10px}
-  .dhead .id{font-size:11px;letter-spacing:.28em;color:var(--mute)}
-  .topic{color:var(--mute);font-weight:300;max-width:58ch;margin-bottom:30px}
-  .guests{list-style:none}
-  .guests li{display:grid;grid-template-columns:180px 1fr;gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}
-  .guests li:last-child{border-bottom:0}
-  .guests .n{font-weight:500}
-  .guests .r{color:#b9b6ae;font-weight:300}
-  @media(max-width:520px){.guests li{grid-template-columns:1fr;gap:0}}
-
-  .spon{display:flex;align-items:baseline;gap:12px;color:var(--mute);font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-top:30px}
-  .fine{color:var(--mute);font-size:13px;margin-top:26px}
-
-  .cta{padding:84px 0 110px;border-top:1px solid var(--line)}
-  .btn{display:inline-block;margin-top:28px;border:1px solid var(--line-2);padding:14px 30px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;transition:all .25s}
-  .btn:hover{background:var(--text);color:#000;border-color:var(--text)}
-  .mail{display:inline-block;margin-top:34px;font-family:var(--display);font-weight:300;font-size:clamp(24px,4.4vw,34px);letter-spacing:.02em;line-height:1.1;border-bottom:1px solid var(--line-2);padding-bottom:8px;transition:border-color .25s;overflow-wrap:anywhere}
-  .mail:hover{border-color:var(--text)}
-  .contact{color:var(--mute);font-size:13px;margin-top:22px}
+<style id="gate-style">
+  @font-face{font-family:'Delight';src:url('../newlander/assets/fonts/Delight-VF.woff2') format('woff2-variations');font-weight:100 900;font-display:swap}
+  html,body{margin:0;background:#000;color:#ECE9E1;font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased}
+  #gate{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;box-sizing:border-box;text-align:center}
+  #gate img{width:34px;height:34px;object-fit:contain;margin-bottom:26px}
+  #gate h1{font-family:'Delight','Jost',sans-serif;font-weight:300;text-transform:uppercase;letter-spacing:.06em;font-size:clamp(24px,4.4vw,34px);margin:0 0 30px}
+  #gate form{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  #gate input{background:transparent;border:1px solid rgba(255,255,255,.22);color:#ECE9E1;padding:13px 16px;font:inherit;font-size:15px;width:230px;outline:none;border-radius:0}
+  #gate input:focus{border-color:#ECE9E1}
+  #gate button{background:transparent;border:1px solid rgba(255,255,255,.22);color:#ECE9E1;padding:13px 26px;font:inherit;font-size:11px;letter-spacing:.22em;text-transform:uppercase;cursor:pointer;transition:all .25s}
+  #gate button:hover{background:#ECE9E1;color:#000;border-color:#ECE9E1}
+  #msg{color:#8b8b8b;font-size:13px;margin-top:18px;min-height:20px}
 </style>
 </head>
 <body>
-
-<header>
-  <div class="wrap">
-    <a class="brand" href="https://agihouse.ai/newlander/"><img src="../newlander/assets/agi-logo.png" alt=""><span>AGI House SF</span></a>
-  </div>
-</header>
-
-<main class="wrap">
-
-  <div class="hero">
-    <div class="eyebrow">For sponsors</div>
-    <h1>Private<br>Dinners</h1>
-    <p class="lead">AGI House SF is the house on the hill where a generation of AI companies got started. <b>Twelve unicorn founders</b> have lived and built here, Anton Osika of Lovable among them.</p>
-    <p class="lead">A few nights a month the same house seats a small table for dinner. Recent guests include <b>Joe Liemandt</b>, Principal of Alpha School (net worth $7.5B), and <b>Jack Conte</b>, co-founder and CEO of Patreon.</p>
-  </div>
-
-  <section>
-    <div class="offer">
-      <div>
-        <div class="eyebrow">Sponsor a dinner</div>
-      </div>
-      <ul class="incl">
-        <li>Seated three-course meal, cooked by Marc Andreessen's private chef.</li>
-        <li>The whole Bay at night from the table: Golden Gate, Alcatraz, Salesforce Tower, Bay Bridge.</li>
-        <li>We handle the curation, the invitations and everything around your sponsorship.</li>
-        <li>You get the guest list before the dinner.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section>
-    <h2 style="margin-bottom:56px">A selection of our three most recent dinners</h2>
-    <div class="dhead"><h2>Compute Dinner</h2></div>
-    <p class="topic">The people who decide what AI runs on, from chips to inference.</p>
-    <ul class="guests">
-      <li><span class="n">Dylan Patel</span><span class="r">Founder and CEO of SemiAnalysis. Started it as a blog in 2020. Today it is the #1 technology newsletter on Substack, with a team of about 100 and $100M+ in projected 2026 revenue.</span></li>
-      <li><span class="n">Sid Sheth</span><span class="r">Co-founder and CEO of d-Matrix. Raised $450M at a $2B valuation to build AI inference chips.</span></li>
-      <li><span class="n">Sharon Zhou</span><span class="r">Former VP of AI at AMD, reporting to Lisa Su. Now at Anthropic. Founded Lamini, PhD under Andrew Ng.</span></li>
-      <li><span class="n">Guillaume Verdon</span><span class="r">Founder and CEO of Extropic, building thermodynamic computers. Formerly quantum at Google X. Started the e/acc movement and is known on Twitter as Beff Jezos.</span></li>
-      <li><span class="n">Jeremy Nixon</span><span class="r">CEO of Infinity. Co-founded AGI House together with Andrej Karpathy, co-founder of OpenAI. Formerly Google Brain.</span></li>
-      <li><span class="n">David Kanter</span><span class="r">Founder of MLCommons, the body behind MLPerf, the industry-standard AI benchmark.</span></li>
-      <li><span class="n">Chaoyu Yang</span><span class="r">Founder and CEO of BentoML, acquired by Modular in 2026. Early engineer at Databricks.</span></li>
-      <li><span class="n">Jasper Zhang</span><span class="r">Co-founder and CEO of Hyperbolic. Raised $20M to build an open GPU cloud.</span></li>
-      <li><span class="n">Mark Saroufim</span><span class="r">Co-founder of GPU Mode, the largest community of GPU programmers. PyTorch engineer at Meta.</span></li>
-    </ul>
-  </section>
-
-  <section>
-    <div class="dhead"><h2>German Mafia Dinner</h2></div>
-    <p class="topic">The German founders of San Francisco, on how they pull each other up and bring the best of Germany over.</p>
-    <ul class="guests">
-      <li><span class="n">Andrej Safundzic</span><span class="r">Co-founder and CEO of Lumos. Raised $65M+ from a16z and Scale Venture Partners.</span></li>
-      <li><span class="n">Paul Schraven</span><span class="r">Co-founder of Packmatic. Raised a €15M Series A led by EQT Ventures, with the Zalando founders as angels.</span></li>
-      <li><span class="n">Eike Gerhardt</span><span class="r">Co-founder of Autopoiesis Sciences. Raised an $11M seed led by Threshold Ventures to build an autonomous AI scientist.</span></li>
-      <li><span class="n">Zeno Fox</span><span class="r">Co-founder of Continuity, a resident company at The Engine. Raised $11M for real-time blood biomarker tracking, first human test done.</span></li>
-      <li><span class="n">Mike</span><span class="r">Sold two B2B companies. Now a super angel in San Francisco.</span></li>
-      <li><span class="n">Tim Saval</span><span class="r">Founder and CEO of Humanform, part of the NVIDIA Inception program. Leads EU Inc., the European C Corp, and incubates nuclear energy startups. Previously founded Plural.</span></li>
-      <li><span class="n">Marvin Abdel-Massih</span><span class="r">Co-founder and COO of Uplane (Y Combinator F25). $4.5M seed led by Play Ventures with 20VC. Customers include AG1 and Kalshi.</span></li>
-      <li><span class="n">Kimberly Breuer</span><span class="r">Founder of Feeling Labs, an independent AI research lab. Previously co-founded Likeminded, which raised €7.4M from Holtzbrinck Digital and Heartcore before merging with nilo.</span></li>
-      <li><span class="n">Sebastian Scott</span><span class="r">Co-founder and CEO of Clera. Raised $3M led by 1984 Ventures. 85,000 candidates and 600+ venture-backed startups on the platform.</span></li>
-      <li><span class="n">David Colombo</span><span class="r">Founder and CEO of Alaris Security. At 19 he gained remote access to 25+ Teslas in 13 countries and reported it to Tesla.</span></li>
-      <li><span class="n">Julius Hillebrand</span><span class="r">Co-founder of Dodo (Y Combinator S24). AI agents that run operations for healthcare clinics.</span></li>
-      <li><span class="n">Dünya Baradari</span><span class="r">Founder of the Augmentation Lab. MIT Media Lab researcher combining brain-computer interfaces with LLMs.</span></li>
-      <li><span class="n">Alex Doudkin</span><span class="r">Co-founder and CEO of Minds. Synthetic market research that simulates customers for marketing and product teams.</span></li>
-      <li><span class="n">Julius Lutz</span><span class="r">Founder and CEO of Promoplug, a bootstrapped Berlin media agency for Gen Z. ESNS 2026 speaker, Business Punk columnist.</span></li>
-    </ul>
-    <p class="spon">With thanks to our sponsor <img src="assets/rho.svg" alt="Rho" style="height:15px"></p>
-  </section>
-
-  <section>
-    <div class="dhead"><h2>A Peptide Feast</h2></div>
-    <p class="topic">The founders, manufacturers and operators building the American peptide industry.</p>
-    <ul class="guests">
-      <li><span class="n">Hanieh Sigari</span><span class="r">Founder and CEO of EllieMD. Took the telehealth platform from $0 to $100M+ in annualized sales with 150,000+ customers.</span></li>
-      <li><span class="n">James Sinka</span><span class="r">Unicorn founder (Y Combinator W19) and trained chemist. Founder of Reactorfield, co-founder of Orange DAO, the $50M YC alumni fund.</span></li>
-      <li><span class="n">Jeff Tang</span><span class="r">Founder of Athens Research (Y Combinator W21) and Eat Blueprint, acquired by Bryan Johnson. Led food and diagnostics at Blueprint.</span></li>
-      <li><span class="n">Robin Guo</span><span class="r">Co-founder and CEO of Lionbio. $6M seed backed by South Park Commons for nasal GLP-1 delivery. Former investor at a16z.</span></li>
-      <li><span class="n">Jana Bobosikova</span><span class="r">Founder and CEO of 12:01, the studio behind READY. Co-founder of KIKI World. Her content has generated more than 100 million views. Vogue Business 100 Innovators.</span></li>
-      <li><span class="n">Josh Swider</span><span class="r">Co-founder and CEO of Infinite Chemical Analysis Labs, with accredited labs in California and Michigan. PhD chemist, now building pharmaceutical ingredient manufacturing in America.</span></li>
-      <li><span class="n">Micah Stubbs</span><span class="r">Co-founder and CEO of Superradiant, an AI research lab. Funding not public.</span></li>
-      <li><span class="n">Toby Gollan-Myers</span><span class="r">Founder of American Bioenhancement, in stealth. Funding amount undisclosed. Existing contracts with the US government.</span></li>
-      <li><span class="n">Yuva Krishnapillai</span><span class="r">Co-founder of Haus, the San Francisco biotech accelerator.</span></li>
-      <li><span class="n">Jimmy Hsu</span><span class="r">Founder of Sightware, defense and monitoring systems. Previously co-founded Astro Financial.</span></li>
-      <li><span class="n">Josh Dong</span><span class="r">Co-founder of Temi. Cash-pay telehealth that sells GLP-1 prescriptions at pharmacy-direct prices.</span></li>
-      <li><span class="n">Thomas Fornarelli</span><span class="r">Casetides. US maker of 48-hour cold-chain capsules and injection devices for peptides.</span></li>
-      <li><span class="n">Jeff Dalli</span><span class="r">Co-founder of Afterglow. Peptides as dissolvable sublingual strips.</span></li>
-    </ul>
-    <p class="spon">With thanks to our sponsor <img src="assets/orrick.svg" alt="Orrick" style="height:30px"></p>
-    <p class="fine">And more. Sponsors receive the full guest list before their dinner.</p>
-  </section>
-
-  <div class="cta">
-    <div class="eyebrow">Next step</div>
-    <h2 style="margin-top:16px">Sponsor a dinner</h2>
-    <p class="lead" style="margin-top:20px">Send an email with who you want in the room. We build the guest list around it and send it to you before the night.</p>
-    <a class="mail" href="mailto:julius@agihouse.ai?subject=Private%20dinner%20at%20AGI%20House%20SF">julius@agihouse.ai</a>
-    <div class="contact">Julius Ritter · +1 (646) 546-7965 · 170 Saint Germain Ave, San Francisco</div>
-  </div>
-
-</main>
+<div id="gate">
+  <img src="../newlander/assets/agi-logo.png" alt="">
+  <h1>Private Dinners</h1>
+  <form id="f"><input id="pw" type="password" placeholder="Password" autocomplete="current-password" autofocus><button type="submit">Enter</button></form>
+  <div id="msg"></div>
+</div>
+<script>
+(function(){
+  var D={s:"LQywfpMevM2+20EN8CPX5w==",i:"adf99HnlyaavtAtK",c:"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",n:600000};
+  function u(b){var s=atob(b),a=new Uint8Array(s.length);for(var k=0;k<s.length;k++)a[k]=s.charCodeAt(k);return a}
+  async function open(pw){
+    var base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
+    var key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:u(D.s),iterations:D.n,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+    var pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:u(D.i)},key,u(D.c));
+    var o=JSON.parse(new TextDecoder().decode(pt));
+    var st=document.createElement('style');st.textContent=o.style;
+    document.getElementById('gate-style').remove();document.head.appendChild(st);
+    document.body.innerHTML=o.body;window.scrollTo(0,0);
+  }
+  var msg=document.getElementById('msg'),K='agih-dinners-pw';
+  async function attempt(pw,quiet){
+    try{await open(pw);try{localStorage.setItem(K,pw)}catch(e){}}
+    catch(e){try{localStorage.removeItem(K)}catch(_){}if(!quiet)msg.textContent='Wrong password.'}
+  }
+  document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();msg.textContent='';attempt(document.getElementById('pw').value.trim(),false)});
+  var saved=null;try{saved=localStorage.getItem(K)}catch(e){}
+  if(saved)attempt(saved,true);
+})();
+</script>
 </body>
 </html>
