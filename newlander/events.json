@@ -1,15 +1,6 @@
 {
-  "generatedAt": "2026-12-10T16:20:52Z",
+  "generatedAt": "2026-12-12T21:19:43Z",
   "upcoming": [
-    {
-      "title": "The New Givers: A Night at AGI House",
-      "startAt": "2026-12-11T03:30:00.000Z",
-      "endAt": "2026-12-11T08:00:00.000Z",
-      "url": "https://luma.com/newgivers",
-      "coverUrl": "https://images.lumacdn.com/api-uploads/70/010d360c-0616-4f0f-a011-5d5b05ca004c.png",
-      "city": "",
-      "venue": ""
-    },
     {
       "title": "SF \u00d7 MIT Hack Day: Peptides - Claims vs Evidence",
       "startAt": "2027-01-23T18:00:00.000Z",
@@ -30,6 +21,15 @@
     }
   ],
   "past": [
+    {
+      "title": "The New Givers: A Night at AGI House",
+      "startAt": "2026-12-11T03:30:00.000Z",
+      "endAt": "2026-12-11T08:00:00.000Z",
+      "url": "https://luma.com/newgivers",
+      "coverUrl": "https://images.lumacdn.com/api-uploads/70/010d360c-0616-4f0f-a011-5d5b05ca004c.png",
+      "city": "",
+      "venue": ""
+    },
     {
       "title": "The Data Dinner [STAGED]",
       "startAt": "2026-12-03T02:00:00.000Z",
@@ -468,15 +468,6 @@
       "endAt": "2026-06-16T05:00:00.000Z",
       "url": "https://luma.com/neolab1",
       "coverUrl": "https://images.lumacdn.com/api-uploads/ab/a3b7a213-781e-4a6d-b01d-331da15c784b.png",
-      "city": "",
-      "venue": ""
-    },
-    {
-      "title": "The California Peptide Club III",
-      "startAt": "2026-06-14T00:30:00.000Z",
-      "endAt": "2026-06-14T07:00:00.000Z",
-      "url": "https://luma.com/californiapeptideclub3",
-      "coverUrl": "https://images.lumacdn.com/uploads/iq/3e1fa469-9e38-469b-8ab6-b1b7925a27f9.png",
       "city": "",
       "venue": ""
     }
